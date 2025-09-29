@@ -1,0 +1,31 @@
+{
+  "name": "ytmusicdl",
+  "version": "1.0.0",
+  "description": "TypeScript simple API wrapper for YouTube Music",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsup"
+  },
+  "keywords": [
+    "YTMusic",
+    "Youtube Music",
+    "Music API",
+    "music",
+    "yt",
+    "YTMusicDL",
+    "wrapper"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gabrielgamaalves/ytmusicdl.git"
+  },
+    "homepage": "https://github.com/gabrielgamaalves/ytmusicdl#readme",
+  "author": "Gabriel Gama Alves",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^24.6.0",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.2"
+  }
+}
